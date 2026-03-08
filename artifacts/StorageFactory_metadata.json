@@ -1,0 +1,117 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "createSimpleStorageContract",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "listOfSimpleStorageContracts",
+				"outputs": [
+					{
+						"internalType": "contract SimpleStorage",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_simpleStorageIndex",
+						"type": "uint256"
+					}
+				],
+				"name": "sfGet",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_simpleStorageIndex",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_newSimpleStorageNumber",
+						"type": "uint256"
+					}
+				],
+				"name": "sfStore",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"StorageFactory.sol": "StorageFactory"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"SimpleStorage.sol": {
+			"keccak256": "0x586aedd94215ba465e183288b92b3594bcb54ba6f444b77cc4c6049914b007c2",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://60dfcab4bc67c8e74ce2b5ab8d4cea31c5a8611b01a6674109686bcd3fa73b39",
+				"dweb:/ipfs/Qmc23wuCK4PPKMphJiaVKvy2QRMF1iQKbXdxbks99RV755"
+			]
+		},
+		"StorageFactory.sol": {
+			"keccak256": "0x7766a193c65cf8bbb663eff997cacc502c955514783f55ea80b04d31f58a9636",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://fb605594517770dacecf6a867dcdc3f24c2bfd6f887919b426cc39da383728e6",
+				"dweb:/ipfs/QmQPjnikmj5cdckkwLMHSfLsrXrwLYYFqdyNtgLHawzC4i"
+			]
+		}
+	},
+	"version": 1
+}
